@@ -1,0 +1,9 @@
+# Chaves privadas - jamais versionar
+*.pem
+*.ppk
+
+# Prints originais, sem tarja (contem ID de conta e IP do administrador)
+img/_originais/
+
+# Estado local
+.instance-id
