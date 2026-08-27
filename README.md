@@ -10,6 +10,13 @@
 | **Ambiente** | AWS Academy Learner Lab (`ALLv2PT-BR-LTI13-183540`) |
 | **Região** | `us-east-1` (Norte da Virgínia) |
 
+> ### 🔗 Prova de funcionamento — acesso externo
+>
+> <http://32.196.226.209>
+>
+> Servidor web publicado pela instância criada nesta atividade. Responde enquanto a sessão
+> do AWS Academy Learner Lab estiver ativa; ver a nota de disponibilidade na seção 17.
+
 ---
 
 ## 1. Objetivo
@@ -439,7 +446,7 @@ A instância foi parada e reiniciada entre sessões do laboratório, recebendo u
 
 Todos os valores são lidos em tempo de execução do serviço de metadados da própria instância — o que comprova que a página é servida pela máquina provisionada nesta atividade, e não por conteúdo estático preparado previamente.
 
-Acesso pelo navegador em `http://32.196.226.209`:
+Acesso pelo navegador em <http://32.196.226.209>:
 
 ![Acesso externo pelo navegador](img/11_website_running.png)
 *Página servida pela instância, acessada pela Internet no endereço `32.196.226.209`.*
@@ -647,7 +654,7 @@ O script [`coletar-evidencias.sh`](coletar-evidencias.sh) reúne, num único arq
 
 A prova final do funcionamento da máquina consiste no **acesso externo ao servidor web**.
 
-> ### 🔗 Link externo: **http://`32.196.226.209`**
+> ### 🔗 Link externo: <http://32.196.226.209>
 
 Ao acessar esse endereço, é apresentada a página de validação gerada pela própria instância, exibindo Instance ID, tipo, região e zona de disponibilidade, IPs, AMI, versão do sistema operacional e horário de geração — o que comprova que a infraestrutura provisionada está funcionando corretamente e que o conteúdo se origina da máquina criada nesta atividade.
 
